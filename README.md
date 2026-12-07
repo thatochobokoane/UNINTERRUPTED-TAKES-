@@ -5,7 +5,7 @@ A responsive, single-page static website built with HTML, CSS and vanilla JavaSc
 ## Files
 
 - `index.html` — all nine website sections, navigation, responsive styling and the interactive Systems Check.
-- `assets/glasses-on-stacked-books.jpg` — custom still-life artwork used in the About Us hero.
+- `assets/glasses-on-stacked-book.jpg` — custom still-life artwork used in the About Us hero.
 
 ## Deploy to Vercel
 
